@@ -1,5 +1,7 @@
 # FOTELP-VOX Radiotherapy Parameter Optimization
 
+This repository is a cleaned-up version of the code originally written during a research internship at SANU in summer 2025.
+
 Automatic tuning of input parameters for Monte Carlo radiotherapy simulations
 of eye cancer treatment using **FOTELP-VOX**.
 
